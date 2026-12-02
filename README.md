@@ -100,6 +100,8 @@ The executables are built with [PyInstaller](https://pyinstaller.org).
    ---or---
    pyinstaller --onefile --noconsole --collect-all customtkinter LAN_TXT_Chat.py
    ```
+## License
 
+Released under the [MIT License](LICENSE).
    
 ## By Abderrahmane GHAZI
