@@ -1,4 +1,6 @@
-<img width="2205" height="1625" alt="Capture d&#39;écran 2026-12-02 205002" src="https://github.com/user-attachments/assets/dff69cfe-1e90-41c1-851a-d7e4ea726c3d" />
+<p align="center">
+  <img width="600" alt="Capture d&#39;écran 2026-12-02 205002" src="https://github.com/user-attachments/assets/dff69cfe-1e90-41c1-851a-d7e4ea726c3d" />
+</p>
 
 # LAN Chat
 
@@ -98,8 +100,6 @@ The executables are built with [PyInstaller](https://pyinstaller.org).
    ---or---
    pyinstaller --onefile --noconsole --collect-all customtkinter LAN_TXT_Chat.py
    ```
-
-3. The finished executable appears in `dist/`.
 
    
 ## By Abderrahmane GHAZI
