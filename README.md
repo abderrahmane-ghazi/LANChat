@@ -1,3 +1,5 @@
+<img width="2205" height="1625" alt="Capture d&#39;écran 2026-12-02 205002" src="https://github.com/user-attachments/assets/dff69cfe-1e90-41c1-851a-d7e4ea726c3d" />
+
 # LAN Chat
 
 A local-network chat application written in Python. One user hosts a group, others on the same network join it, and everyone can exchange messages and share files.
@@ -98,5 +100,6 @@ The executables are built with [PyInstaller](https://pyinstaller.org).
    ```
 
 3. The finished executable appears in `dist/`.
+
    
 ## By Abderrahmane GHAZI
